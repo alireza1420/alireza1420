@@ -1,5 +1,8 @@
 # 💫 About Me:
-I'm currently working on a 3D, Interactive website with react, redux and threejs <br><br>I'm looking to collaborate on Web-based projects<br><br>I'm currently expanding my knowledge of Javascript and looking forward to learning<br>nodeJs<br><br>
+Hi, my name is Alireza, and I am currently a Computer Science Master's student at Uppsala University, Graduating in Jun 2026 <br>
+
+I have previously worked as a web developer and currently I am more interested in ML-based projects, you can check out some of my past projects here, including a Comparative ML pipeline, a RAG-based chatbot for suggesting recipes, and analysis of COVID-19 datasets from The New York Times and vaccination records in the United States.
+<br>
 
 
 ## 🌐 Socials:
