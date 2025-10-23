@@ -3,6 +3,11 @@ Hi, my name is Alireza, and I am currently a Computer Science Master's student a
 
 I have previously worked as a web developer and currently I am more interested in ML-based projects, you can check out some of my past projects here, including a Comparative ML pipeline, a RAG-based chatbot for suggesting recipes, and analysis of COVID-19 datasets from The New York Times and vaccination records in the United States.
 <br>
+<br>
+
+You can find some of the links and previous tools I used in my projects.
+
+cheers!
 
 
 ## 🌐 Socials:
